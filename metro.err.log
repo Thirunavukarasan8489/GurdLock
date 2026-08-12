@@ -1,0 +1,21 @@
+node:internal/fs/watchers:262
+    throw error;
+    ^
+
+Error: ENOENT: no such file or directory, watch 'F:\Thiru\frontend\Personal\GurdLock\node_modules\react-native-vision-camera\android\build\generated\source\codegen\jni\react\renderer\components'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at #watchdir (F:\Thiru\frontend\Personal\GurdLock\node_modules\metro-file-map\src\watchers\FallbackWatcher.js:133:33)
+    at F:\Thiru\frontend\Personal\GurdLock\node_modules\metro-file-map\src\watchers\FallbackWatcher.js:58:25
+    at Walker.<anonymous> (F:\Thiru\frontend\Personal\GurdLock\node_modules\metro-file-map\src\watchers\FallbackWatcher.js:378:5)
+    at Walker.emit (node:events:518:28)
+    at F:\Thiru\frontend\Personal\GurdLock\node_modules\walker\lib\walker.js:69:16
+    at FSReqCallback.oncomplete (node:fs:187:23) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: 'F:\\Thiru\\frontend\\Personal\\GurdLock\\node_modules\\react-native-vision-camera\\android\\build\\generated\\source\\codegen\\jni\\react\\renderer\\components',
+  filename: 'F:\\Thiru\\frontend\\Personal\\GurdLock\\node_modules\\react-native-vision-camera\\android\\build\\generated\\source\\codegen\\jni\\react\\renderer\\components'
+}
+
+Node.js v22.18.0
